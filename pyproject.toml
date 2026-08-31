@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-system"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "pypdf",
+    "beautifulsoup4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["classes", "document_loader"]

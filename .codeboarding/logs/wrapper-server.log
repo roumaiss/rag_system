@@ -1,0 +1,417 @@
+[stderr] INFO:     Started server process [7864]
+[stderr] INFO:     Waiting for application startup.
+[stderr] INFO:     Application startup complete.
+[stderr] INFO:     Uvicorn running on http://127.0.0.1:8767 (Press CTRL+C to quit)
+INFO:     127.0.0.1:52216 - "GET /health HTTP/1.1" 200 OK
+[stderr] INFO:     ('127.0.0.1', 52217) - "WebSocket /ws" [accepted]
+[stderr] 2026-08-31 10:43:02 INFO     [codeboarding_pro.ws.server:258] WebSocket connected: session 99638a45-510f-4a9b-ac43-9043d1ed1111
+[stderr] INFO:     connection open
+[stderr] 2026-08-31 10:43:02 INFO     [tool_registry.manifest:309] has_required_tools: csharp unavailable (dotnet missing); skipping check
+[stderr] 2026-08-31 10:43:02 INFO     [codeboarding_pro.lsp.bootstrap:56] LSP startup attempt 1/3
+[stderr] 2026-08-31 10:43:02 INFO     [codeboarding_pro.session:183] Session 99638a45-510f-4a9b-ac43-9043d1ed1111 initialized: repo=C:\Users\R.amirouche\rag_system, project=rag_system, output=C:\Users\R.amirouche\rag_system\.codeboarding
+[stderr] 2026-08-31 10:43:03 INFO     [static_analyzer:238] Starting engine LSP client for Python at C:\Users\R.amirouche\rag_system
+[stderr] 2026-08-31 10:43:03 INFO     [static_analyzer:263] Python LSP start: 0.5s
+[stderr] 2026-08-31 10:43:03 INFO     [codeboarding_pro.file_monitor:106] FileMonitor started for C:\Users\R.amirouche\rag_system
+[stderr] 2026-08-31 10:43:03 INFO     [codeboarding_pro.session:202] Session 99638a45-510f-4a9b-ac43-9043d1ed1111: FileMonitor activated
+[stderr] 2026-08-31 10:43:03 INFO     [codeboarding_pro.session:243] Session 99638a45-510f-4a9b-ac43-9043d1ed1111: LSP wiring complete
+[stderr] 2026-08-31 10:43:03 INFO     [codeboarding_pro.lsp.bootstrap:67] LSP clients started successfully (attempt 1)
+[stderr] 2026-08-31 11:03:15 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:03:16 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:03:16 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:40:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:40:53 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:40:53 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:25 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:26 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:26 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:31 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:32 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:32 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:36 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:37 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:37 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:39 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:39 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:39 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:42 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:42 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:42 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:44 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:44 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:44 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:45 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:46 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:46 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:47 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:48 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:48 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:50 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:50 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:50 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:52 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:52 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:53 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:54 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:54 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:55 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:56 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:56 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:57 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:57 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:57 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:41:59 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:41:59 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:41:59 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:01 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:01 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:01 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:04 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:05 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:05 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:09 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:09 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:09 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:11 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:11 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:11 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:15 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:15 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:15 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:18 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:19 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:19 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:20 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:21 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:21 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:24 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:24 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:24 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:25 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:25 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:26 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:26 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:42:28 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:42:29 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:42:29 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:45:00 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:45:01 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:45:01 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:45:06 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:45:07 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:45:07 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:46:10 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:46:11 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:46:11 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:46:12 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:46:12 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:46:12 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:46:14 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:46:14 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:46:14 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:46:16 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:46:16 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:46:16 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 11:46:19 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 11:46:19 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 11:46:19 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:38 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:39 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:39 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:40 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:41 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:41 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:42 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:42 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:42 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:43 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:44 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:44 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:53 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:53 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:02:54 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:02:55 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:02:55 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:08 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:09 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:09 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:31 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:31 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:31 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:35 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:36 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:36 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:39 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:39 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:39 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:40 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:41 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:41 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:43 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:43 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:43 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:45 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:45 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:45 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:48 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:48 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:48 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:49 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:50 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:50 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:03:50 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:03:51 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:03:51 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:09:55 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:09:56 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:09:56 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:22:27 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:22:28 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:22:28 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:22:30 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:22:31 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:22:31 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:22:32 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:22:33 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:22:33 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:22:40 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:22:40 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:22:40 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:26:17 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:26:17 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:26:17 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:26:20 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:26:20 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:26:21 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:26:21 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:26:25 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:26:26 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:26:26 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:26:36 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:26:36 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:26:36 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:29:51 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:29:51 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:29:51 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:31:23 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:31:23 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:31:23 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:32:20 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:32:20 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:32:20 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:33:18 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:33:18 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:33:18 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:33:37 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:33:38 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:33:38 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:33:55 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:33:56 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:33:56 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:33:58 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 12:33:59 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:33:59 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:35:39 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:35:40 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:35:40 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:35:46 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:35:47 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:35:47 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:35:55 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:35:56 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:35:56 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 12:42:16 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 12:42:17 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 12:42:17 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:33:11 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:33:12 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:33:12 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:33:12 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:33:40 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:33:41 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:33:41 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:33:42 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:33:42 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:33:42 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:33:58 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 13:33:59 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:33:59 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:34:08 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:34:09 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:34:09 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:45 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:53:45 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:53:45 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:49 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:53:50 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:53:50 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:53:53 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:53:53 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:54 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:53:54 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:53:54 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:57 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:53:58 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:53:58 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:53:59 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:54:00 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:54:00 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:54:03 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:54:03 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:54:03 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:54:04 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:54:05 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:54:05 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:55:22 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:55:23 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:55:23 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:57:08 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:57:09 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:57:09 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:57:13 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:57:14 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:57:14 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:57:16 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:57:17 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:57:17 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:57:19 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:57:19 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:57:19 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 13:57:21 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 13:57:21 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 13:57:21 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:02 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:03 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:03 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:12 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:12 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:12 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:19 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:20 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:20 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:20 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:21 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:21 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:21 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:22 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:22 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:24 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:25 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:25 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:33:25 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:33:26 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:33:26 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:35:48 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 14:35:48 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:35:48 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:36:14 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:36:14 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:36:14 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:36:19 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:36:19 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:36:19 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:36:50 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:36:50 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:36:50 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:36:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:36:53 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:36:53 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:40:42 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:40:43 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:40:43 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:40:50 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:40:51 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:40:51 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:40:51 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:40:52 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:40:52 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:40:52 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:40:53 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:40:53 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:40:55 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:40:56 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:40:56 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:28 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:29 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:29 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:32 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:33 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:33 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:33 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:34 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:34 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:37 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:37 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:37 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:38 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:39 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:39 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:41 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:41 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:41 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:41 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:41:57 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:41:58 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:41:58 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:42:02 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:42:02 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:42:02 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:45:09 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 14:45:09 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:45:09 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:50:13 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:50:13 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:50:13 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:55:58 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:55:59 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:55:59 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:56:09 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:56:10 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:56:10 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 14:56:12 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 14:56:12 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 14:56:12 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:10:50 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 15:10:50 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:10:50 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:10:54 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 15:10:54 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:10:54 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:11:21 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:11:22 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:11:22 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:11:26 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:11:26 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:11:26 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:11:28 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:11:28 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:11:28 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:11:30 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:11:31 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:11:31 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:12:49 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:12:49 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:12:49 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:17:27 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:17:27 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:17:27 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:17:39 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:17:40 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:17:40 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:18:24 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:18:24 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:18:24 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:18:32 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:18:33 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:18:33 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:18:40 INFO     [watchfiles.main:308] 2 changes detected
+[stderr] 2026-08-31 15:18:40 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:18:40 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:19:42 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 15:19:43 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:19:43 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
+[stderr] 2026-08-31 15:20:08 INFO     [watchfiles.main:308] 1 change detected
+[stderr] 2026-08-31 15:20:08 WARNING  [codeboarding_pro.analysis_controller:459] Skipping incremental update: full analysis artifacts not ready yet
+[stderr] 2026-08-31 15:20:08 INFO     [codeboarding_pro.analysis_controller:280] No cached analysis results; skipping health report
